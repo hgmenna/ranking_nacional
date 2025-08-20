@@ -1,0 +1,20 @@
+/* public/assets/css/admin.css */
+
+body {
+  font-size: 0.875rem;
+}
+
+.sidebar {
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding-top: 56px; /* altura header */
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+main {
+  margin-left: 250px;
+  padding: 20px;
+}
